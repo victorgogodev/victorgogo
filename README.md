@@ -50,5 +50,4 @@ That instinct turned into shipping software people depend on: clean code, perfor
 
 - **GitHub** · [@victorgogodev](https://github.com/victorgogodev)
 - **Website** · [pawahr.com](https://pawahr.com)
-- **Email** · _your email here_
-- **LinkedIn** · _your profile here_
+- **Email** · [hello@pawahr.com](mailto:hello@pawahr.com)
